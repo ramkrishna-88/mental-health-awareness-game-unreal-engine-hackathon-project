@@ -2,15 +2,9 @@
 Hackathon Project — Team Next Gen Worrier
 
 ----
-- 📌 Overview
-
-This project is a mental health awareness–themed game developed during a hackathon. It combines engaging gameplay with a meaningful message: progress and positivity can transform your environment.
-
-Players must explore a maze-like level, collect coins, and finish the objective before time runs out. As coins are collected, the world visually shifts from darker tones to brighter, calmer lighting — symbolizing emotional improvement and mental clarity.
-
----
 ## Table of Contents
 - <a href="#Gameplay">Gameplay</a>
+- <a href="#Project Overview">Project Overview</a>
 - <a href="#Features">Features</a>
 - <a href="#Technologies Used">Technologies Used</a>
 - <a href="#Project Structure">Project Structure</a>
@@ -20,7 +14,7 @@ Players must explore a maze-like level, collect coins, and finish the objective 
 - <a href="#Team">Team</a>
 - <a href="#Author">Author</a>
 
----
+----
 <h2><a class="anchor" id="Gameplay"></a>Gameplay</h2>
 
 - Player navigates a maze environment
@@ -29,7 +23,14 @@ Players must explore a maze-like level, collect coins, and finish the objective 
 - Collect 10 coins to win
 - If time runs out before collecting all coins → Game Over
 
----
+----
+<h2><a class="anchor" id="Project Overview"></a>Project Overview</h2>
+
+This project is a mental health awareness–themed game developed during a hackathon. It combines engaging gameplay with a meaningful message: progress and positivity can transform your environment.
+
+Players must explore a maze-like level, collect coins, and finish the objective before time runs out. As coins are collected, the world visually shifts from darker tones to brighter, calmer lighting — symbolizing emotional improvement and mental clarity.
+
+----
 <h2><a class="anchor" id="Features"></a>Features</h2>
 
 The game includes a dynamic environment system that visually reflects progress:
@@ -42,9 +43,7 @@ After each coin collected:
 
 This mechanic represents:
 
-  - Growth → Hope → Positivity → Balance
-
----
+----
 <h2><a class="anchor" id="Technologies Used"></a>Technologies Used</h2>
 
 - Engine: Unreal Engine
@@ -52,8 +51,9 @@ This mechanic represents:
 - Lighting: Dynamic lighting adjustment
 - Design: Block mesh prototyping
 - Platform: PC
+  - Growth → Hope → Positivity → Balance
 
---- 
+----
 <h2><a class="anchor" id="Project Structure"></a>Project Structure</h2>
 
 Project/
@@ -64,7 +64,7 @@ Project/
 │── UI/ 
 │── Config/
 
----
+----
 <h2><a class="anchor" id="Level Design"></a>Level Design</h2>
 
 - Maze-style structure for exploration
@@ -72,7 +72,7 @@ Project/
 - Central platform focal point
 - Simple block-based layout for prototype testing
 
----
+----
 <h2><a class="anchor" id="How to Run"></a>How to Run</h2>
 
 - Open Unreal Engine
@@ -80,8 +80,7 @@ Project/
 - Open the main level
 - Click Play
 
----
-
+----
 <h2><a class="anchor" id="Future Improvements"></a>Future Improvements</h2>
 
 - Background music that becomes calmer with progress
@@ -92,7 +91,7 @@ Project/
 - Leaderboard system
 - Save progress feature
 
----
+----
 <h2><a class="anchor" id="Team"></a>Team</h2>
 
 - Team Name: Next Gen Worrier
